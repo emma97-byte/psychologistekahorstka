@@ -4,23 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Էկա Հորստկա | Հոգեբանական Խորհրդատվություն</title>
+
   <style>
     :root {
-      /* «Soft Peachy Delight» պաստելային գունապնակ */
-      --peach-deep: #F3B694;       /* Նուրբ դեղձագույն */
-      --peach-warm: #F8CEB4;       /* Տաք դեղձագույն-վարդագույն */
-      --peach-blush: #FBE4D8;      /* Բաց դեղձագույն-կրեմային */
-      --cream-ivory: #FDF7F2;      /* Կրեմագույն-փղոսկրյա ֆոն */
-      --surface-pure: #FFFFFF;     /* Մաքուր բաց մակերես */
-      --mint-soft: #DCEBE4;        /* Մեղմ անանուխային-կանաչավուն */
-      --sage-pale: #EAF2EC;        /* Շատ բաց եղեսպակագույն */
+      --peach-deep: #F3B694;
+      --peach-warm: #F8CEB4;
+      --peach-blush: #FBE4D8;
+      --cream-ivory: #FDF7F2;
+      --surface-pure: #FFFFFF;
+      --mint-soft: #DCEBE4;
+      --sage-pale: #EAF2EC;
 
-      /* Տեքստի և խորը մինիմալ ակցենտի գույներ */
-      --ink-primary: #2D2624;      /* Հանգիստ մուգ սուրճագույն-ածխագույն */
-      --ink-secondary: #6A5D58;    /* Մեղմ մոխրագույն-շագանակագույն */
-      --ink-muted: #8E7F79;        /* Լրացուցիչ նշումների գույն */
-      --accent-plum: #5A3E46;      /* Խորը գինեգույն-սուրճագույն՝ մինիմալ ակցենտ */
-      --accent-sage: #4B6B5D;      /* Հանգիստ եղեսպակային ակցենտ */
+      --ink-primary: #2D2624;
+      --ink-secondary: #6A5D58;
+      --ink-muted: #8E7F79;
+      --accent-plum: #5A3E46;
+      --accent-sage: #4B6B5D;
+
       --line-subtle: rgba(45, 38, 36, 0.09);
       --line-accent: rgba(243, 182, 148, 0.55);
     }
@@ -36,7 +36,8 @@
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Armenian", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, "Noto Sans Armenian", sans-serif;
       background-color: var(--cream-ivory);
       color: var(--ink-primary);
       line-height: 1.75;
@@ -49,12 +50,13 @@
       padding: 0 28px;
     }
 
-    /* Նավիգացիա */
+    /* NAVIGATION */
+
     header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background-color: rgba(253, 247, 242, 0.88);
+      background-color: rgba(253, 247, 242, 0.92);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--line-subtle);
     }
@@ -71,7 +73,6 @@
       font-weight: 600;
       color: var(--ink-primary);
       text-decoration: none;
-      letter-spacing: 0.2px;
       display: inline-flex;
       align-items: center;
       gap: 10px;
@@ -81,14 +82,18 @@
       width: 10px;
       height: 10px;
       border-radius: 50%;
-      background: linear-gradient(135deg, var(--peach-deep), var(--mint-soft));
+      background: linear-gradient(
+        135deg,
+        var(--peach-deep),
+        var(--mint-soft)
+      );
       border: 1px solid var(--line-accent);
     }
 
     nav ul {
       display: flex;
       list-style: none;
-      gap: 32px;
+      gap: 28px;
       align-items: center;
     }
 
@@ -104,13 +109,14 @@
       color: var(--ink-primary);
     }
 
-    /* Մինիմալ կոճակներ */
+    /* BUTTONS */
+
     .btn-primary {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       background-color: var(--accent-plum);
-      color: var(--surface-pure) !important;
+      color: white !important;
       padding: 13px 28px;
       border-radius: 999px;
       font-size: 0.94rem;
@@ -118,14 +124,13 @@
       text-decoration: none;
       border: none;
       cursor: pointer;
-      transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+      transition: 0.25s ease;
       box-shadow: 0 8px 20px rgba(90, 62, 70, 0.14);
     }
 
     .btn-primary:hover {
       background-color: #462F36;
-      transform: translateY(-1px);
-      box-shadow: 0 10px 24px rgba(90, 62, 70, 0.18);
+      transform: translateY(-2px);
     }
 
     .btn-ghost {
@@ -135,29 +140,28 @@
       color: var(--ink-primary);
       text-decoration: none;
       font-size: 0.94rem;
-      font-weight: 500;
       padding: 12px 24px;
       border-radius: 999px;
       border: 1px solid var(--line-subtle);
       background-color: rgba(255, 255, 255, 0.55);
-      transition: background-color 0.25s ease, border-color 0.25s ease;
+      transition: 0.25s ease;
     }
 
     .btn-ghost:hover {
       background-color: var(--peach-blush);
-      border-color: var(--line-accent);
     }
 
-    /* Բաժինների ընդհանուր ռիթմ */
+    /* GENERAL */
+
     section {
       padding: 56px 0;
+      scroll-margin-top: 95px;
     }
 
     .eyebrow {
       display: inline-block;
       font-size: 0.78rem;
       letter-spacing: 0.12em;
-      text-transform: uppercase;
       font-weight: 600;
       color: var(--accent-sage);
       margin-bottom: 14px;
@@ -186,9 +190,15 @@
       font-size: 1.02rem;
     }
 
-    /* 1. Գլխավոր բաժին (Hero) */
+    /* HERO */
+
     .hero-card {
-      background: linear-gradient(125deg, var(--peach-blush) 0%, var(--cream-ivory) 55%, var(--sage-pale) 100%);
+      background: linear-gradient(
+        125deg,
+        var(--peach-blush) 0%,
+        var(--cream-ivory) 55%,
+        var(--sage-pale) 100%
+      );
       border: 1px solid var(--line-subtle);
       border-radius: 32px;
       padding: 68px 56px;
@@ -198,19 +208,34 @@
       align-items: center;
     }
 
-    .-actions {
+    .hero-actions {
       margin-top: 32px;
       display: flex;
       gap: 14px;
       flex-wrap: wrap;
     }
 
+    .hero-photo {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      width: 100%;
+    }
+
+    .hero-photo img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+      object-position: center 25%;
+      border-radius: 24px;
+      display: block;
+    }
+
     .hero-note {
       background-color: rgba(255, 255, 255, 0.78);
       border: 1px solid var(--line-subtle);
       border-radius: 24px;
-      padding: 36px 30px;
-      text-align: left;
+      padding: 30px;
     }
 
     .hero-note blockquote {
@@ -218,37 +243,12 @@
       font-style: italic;
       color: var(--ink-primary);
       line-height: 1.7;
-      margin-bottom: 20px;
       padding-left: 16px;
       border-left: 2px solid var(--peach-deep);
     }
 
-    .hero-note .meta {
-      font-size: 0.86rem;
-      color: var(--ink-muted);
-    }
-.hero-photo {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-  width: 100%;
-}
+    /* ABOUT */
 
-.hero-photo img {
-  width: 100%;
-  height: 420px;
-  object-fit: cover;
-  object-position: center 25%;
-  border-radius: 24px;
-  display: block;
-}
-
-@media (max-width: 620px) {
-  .hero-photo img {
-    height: 360px;
-  }
-}
-    /* 2. Հոգեբանի մասին */
     .about-grid {
       background-color: var(--surface-pure);
       border: 1px solid var(--line-subtle);
@@ -294,7 +294,6 @@
       font-size: 0.84rem;
       color: var(--accent-plum);
       margin-bottom: 4px;
-      font-weight: 600;
     }
 
     .trait-item span {
@@ -302,9 +301,14 @@
       color: var(--ink-primary);
     }
 
-    /* 3. Ծառայություններ */
+    /* SERVICES */
+
     .services-panel {
-      background: linear-gradient(180deg, var(--sage-pale) 0%, var(--cream-ivory) 100%);
+      background: linear-gradient(
+        180deg,
+        var(--sage-pale) 0%,
+        var(--cream-ivory) 100%
+      );
       border: 1px solid var(--line-subtle);
       border-radius: 32px;
       padding: 64px 56px;
@@ -329,19 +333,18 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      transition: transform 0.25s ease, background-color 0.25s ease;
+      transition: 0.25s ease;
     }
 
     .service-card:hover {
       transform: translateY(-3px);
-      background-color: var(--surface-pure);
+      background-color: white;
     }
 
     .service-num {
       font-size: 0.82rem;
       font-weight: 600;
       color: var(--accent-sage);
-      letter-spacing: 0.08em;
       margin-bottom: 14px;
     }
 
@@ -362,9 +365,61 @@
       color: var(--ink-muted);
     }
 
-    /* 4. Կապի բաժին */
+    /* BOOKING SECTION */
+
+    .booking-panel {
+      background: linear-gradient(
+        135deg,
+        var(--sage-pale),
+        var(--cream-ivory),
+        var(--peach-blush)
+      );
+      border: 1px solid var(--line-subtle);
+      border-radius: 32px;
+      padding: 56px 40px;
+    }
+
+    .booking-heading {
+      max-width: 620px;
+      margin: 0 auto 30px;
+      text-align: center;
+    }
+
+    .booking-heading p {
+      margin-top: 12px;
+    }
+
+    .booking-card {
+      background: white;
+      border-radius: 24px;
+      padding: 14px;
+      border: 1px solid var(--line-subtle);
+      overflow: hidden;
+    }
+
+    .calendly-inline-widget {
+      width: 100%;
+      min-width: 320px;
+      height: 760px;
+      border-radius: 16px;
+    }
+
+    .booking-note {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    /* CONTACT */
+
     .contact-panel {
-      background: linear-gradient(135deg, var(--peach-warm) 0%, var(--peach-blush) 52%, var(--mint-soft) 100%);
+      background: linear-gradient(
+        135deg,
+        var(--peach-warm),
+        var(--peach-blush) 52%,
+        var(--mint-soft)
+      );
       border: 1px solid var(--line-subtle);
       border-radius: 32px;
       padding: 64px 56px;
@@ -397,7 +452,7 @@
     }
 
     form {
-      background-color: var(--surface-pure);
+      background-color: white;
       border: 1px solid var(--line-subtle);
       border-radius: 26px;
       padding: 36px 32px;
@@ -426,14 +481,13 @@
       font-size: 0.95rem;
       color: var(--ink-primary);
       outline: none;
-      transition: border-color 0.2s ease, background-color 0.2s ease;
     }
 
     form input:focus,
     form select:focus,
     form textarea:focus {
       border-color: var(--accent-sage);
-      background-color: var(--surface-pure);
+      background-color: white;
     }
 
     footer {
@@ -443,7 +497,8 @@
       font-size: 0.88rem;
     }
 
-    /* Ադապտիվություն */
+    /* RESPONSIVE */
+
     @media (max-width: 920px) {
       .hero-card,
       .about-grid,
@@ -474,6 +529,16 @@
         gap: 12px;
       }
 
+      nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+      }
+
+      .hero-photo img {
+        height: 360px;
+      }
+
       .traits-list {
         grid-template-columns: 1fr;
       }
@@ -482,13 +547,28 @@
         height: 290px;
       }
 
+      .booking-panel {
+        padding: 32px 12px;
+      }
+
+      .booking-card {
+        padding: 4px;
+      }
+
+      .calendly-inline-widget {
+        height: 780px;
+      }
+
       form {
         padding: 26px 20px;
       }
     }
   </style>
 </head>
+
 <body>
+
+  <!-- NAVIGATION -->
 
   <header>
     <div class="container nav-wrapper">
@@ -496,12 +576,13 @@
         <span class="logo-dot"></span>
         <span>Էկա Հորստկա · Հոգեբան</span>
       </a>
+
       <nav>
         <ul>
           <li><a href="#home">Գլխավոր</a></li>
           <li><a href="#about">Իմ մասին</a></li>
           <li><a href="#services">Ծառայություններ</a></li>
-          <li><a href="#contact" class="btn-primary">Գրանցվել</a></li>
+          <li><a href="#booking" class="btn-primary">Գրանցվել</a></li>
         </ul>
       </nav>
     </div>
@@ -509,157 +590,311 @@
 
   <main class="container">
 
-    <!-- 1. ԳԼԽԱՎՈՐ ԲԱԺԻՆ -->
+    <!-- 1. HOME -->
+
     <section id="home">
       <div class="hero-card">
+
         <div>
-          <span class="eyebrow">Անհատական պրակտիկա · Հանգիստ տարածք</span>
-          <h1>Հանգստություն, ինքնաճանաչում և ներքին հավասարակշռություն</h1>
+          <span class="eyebrow">
+            Անհատական պրակտիկա · Հանգիստ տարածք
+          </span>
+
+          <h1>
+            Հանգստություն, ինքնաճանաչում և ներքին հավասարակշռություն
+          </h1>
+
           <p>
-            Անհատական հոգեբանական խորհրդատվություն՝ տագնապի, հուզական լարվածության, կյանքի փոփոխությունների և ինքնագնահատականի հետ աշխատելու համար։
+            Անհատական հոգեբանական խորհրդատվություն՝ տագնապի,
+            հուզական լարվածության, կյանքի փոփոխությունների
+            և ինքնագնահատականի հետ աշխատելու համար։
           </p>
+
           <div class="hero-actions">
-            
-            <a href="#contact" class="btn-primary">Ամրագրել հանդիպում</a>
-            <a href="#services" class="btn-ghost">Ծառայություններ</a>
+            <a href="#booking" class="btn-primary">
+              Ամրագրել հանդիպում
+            </a>
+
+            <a href="#services" class="btn-ghost">
+              Ծառայություններ
+            </a>
           </div>
         </div>
 
-        
-<div class="hero-photo">
-  <img src="./picture1.png" alt="Էկա Հորստկա՝ հոգեբան">
+        <div class="hero-photo">
 
-  <aside class="hero-note">
-    <blockquote>
-      «Երբ մենք լսում ենք ինքներս մեզ առանց դատելու, սկսվում է իրական փոփոխությունը»։
-    </blockquote>
-    <div class="meta">
-  </aside>
-</div>
+          <img src="./picture1.png"
+               alt="Էկա Հորստկա՝ հոգեբան">
+
+          <aside class="hero-note">
+            <blockquote>
+              «Երբ մենք լսում ենք ինքներս մեզ առանց դատելու,
+              սկսվում է իրական փոփոխությունը»։
+            </blockquote>
+          </aside>
+
+        </div>
+      </div>
     </section>
 
-    <!-- 2. ԻՄ ՄԱՍԻՆ -->
+    <!-- 2. ABOUT -->
+
     <section id="about">
+      <div class="about-grid">
+
+        <div class="portrait-frame">
+          <img src="./picture1.png"
+               alt="Էկա Հորստկա">
+        </div>
+
         <div>
           <span class="eyebrow">Հոգեբանի մասին</span>
-          <h2>Մասնագիտական մոտեցում՝ ջերմությամբ և հարգանքով</h2>
+
+          <h2>
+            Մասնագիտական մոտեցում՝ ջերմությամբ և հարգանքով
+          </h2>
+
           <p>
-            Ողջույն, ես Էկան եմ՝ դիպլոմավորված հոգեբան։ Իմ աշխատանքում համադրում եմ գիտականորեն հիմնավորված մեթոդները և մարդկային անկեղծ աջակցությունը՝ օգնելով Ձեզ գտնել ներքին ռեսուրսներ դժվարին իրավիճակներում։
+            Ողջույն, ես Էկան եմ՝ դիպլոմավորված հոգեբան։
+            Իմ աշխատանքում համադրում եմ գիտականորեն
+            հիմնավորված մեթոդները և մարդկային անկեղծ
+            աջակցությունը՝ օգնելով Ձեզ գտնել ներքին
+            ռեսուրսներ դժվարին իրավիճակներում։
           </p>
 
           <div class="traits-list">
+
             <div class="trait-item">
               <strong>Կրթություն</strong>
               <span>ԵՊՀ Հոգեբանության ֆակուլտետ</span>
             </div>
+
             <div class="trait-item">
               <strong>Մոտեցում</strong>
               <span>Կոգնիտիվ-վարքաբանական և հումանիստական</span>
             </div>
+
             <div class="trait-item">
               <strong>Փորձառություն</strong>
               <span>Ավելի քան 20 տարվա խորհրդատվական պրակտիկա</span>
             </div>
+
             <div class="trait-item">
               <strong>Գաղտնիություն</strong>
-              <span>100% մասնագիտական էթիկայի պահպանում</span>
+              <span>Մասնագիտական էթիկայի պահպանում</span>
             </div>
+
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. ԾԱՌԱՅՈՒԹՅՈՒՆՆԵՐ -->
+    <!-- 3. SERVICES -->
+
     <section id="services">
       <div class="services-panel">
+
         <div class="services-top">
           <span class="eyebrow">Ծառայություններ</span>
+
           <h2>Ինչպե՞ս կարող եմ աջակցել Ձեզ</h2>
-          <p>Յուրաքանչյուր հանդիպում հարմարեցվում է Ձեր անհատական կարիքներին և տեմպին։</p>
+
+          <p>
+            Յուրաքանչյուր հանդիպում հարմարեցվում է
+            Ձեր անհատական կարիքներին և տեմպին։
+          </p>
         </div>
 
         <div class="services-grid">
+
           <article class="service-card">
             <div>
               <div class="service-num">01</div>
               <h3>Անհատական խորհրդատվություն</h3>
-              <p>Աշխատանք տագնապի, սթրեսի, հուզական այրման, վախերի և ինքնավստահության պակասի հետ։</p>
+              <p>
+                Աշխատանք տագնապի, սթրեսի, հուզական այրման,
+                վախերի և ինքնավստահության պակասի հետ։
+              </p>
             </div>
-            <div class="service-foot">60 րոպե </div>
+            <div class="service-foot">60 րոպե</div>
           </article>
 
           <article class="service-card">
             <div>
               <div class="service-num">02</div>
               <h3>Հարաբերությունների հոգեբանություն</h3>
-              <p>Միջանձնային կոնֆլիկտների հաղթահարում, անձնական սահմանների ձևավորում և առողջ հաղորդակցություն։</p>
+              <p>
+                Միջանձնային կոնֆլիկտների հաղթահարում,
+                անձնական սահմանների ձևավորում և
+                առողջ հաղորդակցություն։
+              </p>
             </div>
-            <div class="service-foot">60 րոպե </div>
+            <div class="service-foot">60 րոպե</div>
           </article>
 
           <article class="service-card">
             <div>
               <div class="service-num">03</div>
               <h3>Ճգնաժամային աջակցություն</h3>
-              <p>Աջակցություն կյանքի կտրուկ փոփոխությունների, կորուստների և բարդ որոշումների կայացման փուլում։</p>
+              <p>
+                Աջակցություն կյանքի կտրուկ փոփոխությունների,
+                կորուստների և բարդ որոշումների կայացման փուլում։
+              </p>
             </div>
-            <div class="service-foot">60 րոպե </div>
+            <div class="service-foot">60 րոպե</div>
           </article>
+
         </div>
       </div>
     </section>
 
-    <!-- 4. ԿԱՊԻ ԲԱԺԻՆ -->
+    <!-- 4. CALENDLY BOOKING -->
+
+    <section id="booking">
+      <div class="booking-panel">
+
+        <div class="booking-heading">
+          <span class="eyebrow">Ժամանակացույց և գրանցում</span>
+
+          <h2>Ընտրեք Ձեզ հարմար ժամը</h2>
+
+          <p>
+            Ամրագրեք անհատական խորհրդատվություն՝
+            ընտրելով ազատ օրը և ժամը։
+            Գրանցումը կատարվում է առցանց։
+          </p>
+        </div>
+
+        <div class="booking-card">
+
+          <!-- Replace this URL with your real Calendly event link -->
+
+          <div class="calendly-inline-widget"
+               data-url="https://calendly.com/YOUR-CALENDLY-LINK"
+               style="min-width:320px;height:760px;">
+          </div>
+
+        </div>
+
+        <p class="booking-note">
+          Ամրագրումից հետո հանդիպման հաստատումը
+          կուղարկվի Ձեր նշած էլեկտրոնային փոստին։
+        </p>
+
+      </div>
+    </section>
+
+    <!-- 5. CONTACT -->
+
     <section id="contact">
       <div class="contact-panel">
+
         <div>
           <span class="eyebrow">Կապ</span>
+
           <h2>Կատարեք առաջին քայլը դեպի հանգստություն</h2>
+
           <p>
-            Լրացրեք հայտը կամ կապվեք ինձ հետ հարմար եղանակով։ Ես կպատասխանեմ 24 ժամվա ընթացքում հանդիպման օրն ու ժամը համաձայնեցնելու համար։
+            Լրացրեք հայտը կամ կապվեք ինձ հետ
+            հարմար եղանակով։ Ես կպատասխանեմ
+            24 ժամվա ընթացքում հանդիպման
+            օրն ու ժամը համաձայնեցնելու համար։
           </p>
 
           <div class="contact-list">
-            <div class="contact-row"><strong>Հեռախոս / WhatsApp / Telegram:</strong> +374 (00) 00-00-00</div>
-            <div class="contact-row"><strong>Էլ․ փոստ:</strong> info@psychologist-example.am</div>
-            <div class="contact-row"><strong>Ձևաչափ:</strong> առկա և առցանց՝ ամբողջ աշխարհից</div>
+
+            <div class="contact-row">
+              <strong>Հեռախոս / WhatsApp / Telegram:</strong>
+              +374 (00) 00-00-00
+            </div>
+
+            <div class="contact-row">
+              <strong>Էլ․ փոստ:</strong>
+              info@psychologist-example.am
+            </div>
+
+            <div class="contact-row">
+              <strong>Ձևաչափ:</strong>
+              Առկա և առցանց՝ ամբողջ աշխարհից
+            </div>
+
           </div>
         </div>
 
         <form action="#" method="POST">
+
           <div>
             <label for="name">Ձեր անունը</label>
-            <input type="text" id="name" name="name" placeholder="Օրինակ՝ Մարիամ" required />
+            <input type="text"
+                   id="name"
+                   name="name"
+                   placeholder="Օրինակ՝ Մարիամ"
+                   required>
           </div>
 
           <div>
-            <label for="phone">Հեռախոսահամար կամ Telegram</label>
-            <input type="text" id="phone" name="phone" placeholder="+374 ..." required />
+            <label for="phone">
+              Հեռախոսահամար կամ Telegram
+            </label>
+            <input type="text"
+                   id="phone"
+                   name="phone"
+                   placeholder="+374 ..."
+                   required>
           </div>
 
           <div>
             <label for="format">Նախընտրելի ձևաչափը</label>
+
             <select id="format" name="format">
-              <option value="online">Առցանց (Zoom / Google Meet)</option>
-              <option value="offline">Առկա հանդիպում (Երևան)</option>
+              <option value="online">
+                Առցանց (Zoom / Google Meet)
+              </option>
+
+              <option value="offline">
+                Առկա հանդիպում (Երևան)
+              </option>
             </select>
           </div>
 
           <div>
-            <label for="message">Հակիրճ նշում (ըստ ցանկության)</label>
-            <textarea id="message" name="message" rows="3" placeholder="Ի՞նչ հարցով կցանկանայիք դիմել..."></textarea>
+            <label for="message">
+              Հակիրճ նշում (ըստ ցանկության)
+            </label>
+
+            <textarea id="message"
+                      name="message"
+                      rows="3"
+                      placeholder="Ի՞նչ հարցով կցանկանայիք դիմել...">
+            </textarea>
           </div>
 
-          <button type="submit" class="btn-primary">Ուղարկել հայտը</button>
+          <button type="submit" class="btn-primary">
+            Ուղարկել հայտը
+          </button>
+
         </form>
+
       </div>
     </section>
 
   </main>
 
+  <!-- FOOTER -->
+
   <footer>
-    <p>© 2026 Էկա Հորստկա · Հոգեբանական Խորհրդատվություն</p>
+    <p>
+      © 2026 Էկա Հորստկա · Հոգեբանական Խորհրդատվություն
+    </p>
   </footer>
+
+  <!-- CALENDLY SCRIPT -->
+
+  <script
+    src="https://assets.calendly.com/assets/external/widget.js"
+    type="text/javascript"
+    async>
+  </script>
 
 </body>
 </html>
